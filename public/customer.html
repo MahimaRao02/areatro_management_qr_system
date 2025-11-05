@@ -7,13 +7,31 @@
   <link rel="stylesheet" href="style.css" />
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<!--<body>
   <header class="topbar">
     <div class="brand">
       <h1>Alpha Square</h1>
       <small id="tableBadge"></small>
     </div>
     <button id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button>
+  </header>-->
+  <body>
+  <header class="topbar" style="display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: white; box-shadow: 0 2px 6px rgba(0,0,0,0.06);">
+    <div style="display: flex; gap: 10px; align-items: center;">
+      <a href="table-select.html" style="background: #f0f0f0; color: #333; padding: 8px 16px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">
+        ← Back
+      </a>
+      <a href="index.html" style="background: #e65100; color: white; padding: 8px 16px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">
+        🏠 Home
+      </a>
+    </div>
+    <div class="brand" style="flex: 1; text-align: center;">
+      <h1 style="margin: 0; font-size: 20px;">Alpha Square</h1>
+      <small id="tableBadge" style="display: block; color: #666;"></small>
+    </div>
+    <button id="cartBtn" class="bg-orange-500 text-white px-4 py-2 rounded-lg" style="background: #e65100; color: white; border: none; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: bold;">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </button>
   </header>
 
   <main class="container">
@@ -51,10 +69,18 @@
         <button id="closeTrack">✕</button>
       </header>
       <div id="trackContent" class="p-6"></div>
-      <footer class="modal-footer">
+      <!--<footer class="modal-footer">
         <button id="orderMore" class="bg-orange-500 text-white px-6 py-2 rounded-lg">Order More</button>
         <button id="exitBtn" class="bg-gray-300 text-gray-800 px-6 py-2 rounded-lg">Exit</button>
-      </footer>
+      </footer>-->
+      <footer class="modal-footer" style="display: flex; gap: 10px; justify-content: center; padding: 20px;">
+  <button id="orderMore" class="bg-orange-500 text-white px-6 py-3 rounded-lg" style="background: #e65100; color: white; border: none; padding: 12px 24px; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 16px;">
+    🍕 Order More
+  </button>
+  <button id="exitBtn" class="bg-gray-300 text-gray-800 px-6 py-3 rounded-lg" style="background: #f0f0f0; color: #333; border: none; padding: 12px 24px; border-radius: 8px; cursor: pointer; font-weight: bold; font-size: 16px;">
+    🏠 Back to Home
+  </button>
+</footer>
     </div>
   </div>
 
